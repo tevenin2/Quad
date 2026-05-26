@@ -1,0 +1,43 @@
+# 가상환경
+.venv/
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 실험 결과/학습 결과 (코드만 올림)
+artifacts/
+runs/
+models/
+results/
+videos/
+train_test_/
+
+# MuJoCo
+.mujoco/
+mjkey.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 로그
+*.log
+logs/
+
